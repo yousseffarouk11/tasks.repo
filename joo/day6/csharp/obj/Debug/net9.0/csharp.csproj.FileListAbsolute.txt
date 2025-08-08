@@ -1,0 +1,14 @@
+c:\Users\DELL\Desktop\csharp\bin\Debug\net9.0\csharp.exe
+C:\Users\DELL\Desktop\csharp\bin\Debug\net9.0\csharp.deps.json
+C:\Users\DELL\Desktop\csharp\bin\Debug\net9.0\csharp.runtimeconfig.json
+c:\Users\DELL\Desktop\csharp\bin\Debug\net9.0\csharp.dll
+c:\Users\DELL\Desktop\csharp\bin\Debug\net9.0\csharp.pdb
+c:\Users\DELL\Desktop\csharp\obj\Debug\net9.0\csharp.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DELL\Desktop\csharp\obj\Debug\net9.0\csharp.AssemblyInfoInputs.cache
+c:\Users\DELL\Desktop\csharp\obj\Debug\net9.0\csharp.AssemblyInfo.cs
+c:\Users\DELL\Desktop\csharp\obj\Debug\net9.0\csharp.csproj.CoreCompileInputs.cache
+c:\Users\DELL\Desktop\csharp\obj\Debug\net9.0\csharp.dll
+c:\Users\DELL\Desktop\csharp\obj\Debug\net9.0\refint\csharp.dll
+c:\Users\DELL\Desktop\csharp\obj\Debug\net9.0\csharp.pdb
+C:\Users\DELL\Desktop\csharp\obj\Debug\net9.0\csharp.genruntimeconfig.cache
+C:\Users\DELL\Desktop\csharp\obj\Debug\net9.0\ref\csharp.dll

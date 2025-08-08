@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Popular Movies</title>
+  <style>
+    .movie {
+      display: inline-block;
+      border: 1px solid #f17d7d;
+      border-radius: 10px;
+      padding: 10px;
+      margin: 10px;
+      max-width: 220px;
+      vertical-align: top;
+      box-sizing: border-box;
+      box-shadow: 2px 2px  2px 2px rgb(255, 0, 0);
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 5px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 19px;
+      color:yellow;
+      margin: 0 0 5px;
+    }
+
+    p {
+      font-size: 14px;
+      margin: 0 0 5px;
+      color: green;
+    }
+    body{
+
+        background-color: #000;
+    }
+    h1{
+        color: red;
+        box-shadow: 2px 2px 2px yellow;
+        display: inline-block;
+      
+        font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Top 10 Popular Movies🎬(joe farouk)</h1>
+  <div id="movies-container"></div>
+
+  <script>
+    const apiKey = 'fbf55a73cde53cdabedb823dd457b88f'; 
+    const url = `https://api.themoviedb.org/3/movie/popular?api_key=${apiKey}&language=en-US&page=1`;
+
+    fetch(url)
+      .then(res => res.json())
+      .then(data => {
+        const movies = data.results.slice(0, 10); 
+        const container = document.getElementById('movies-container');
+
+        movies.forEach(movie => {
+          const movieElement = document.createElement('div');
+          movieElement.classList.add('movie');
+
+          movieElement.innerHTML = `
+            <img src="https://image.tmdb.org/t/p/w500${movie.poster_path}" alt="${movie.title}">
+            <h2>${movie.title}</h2>
+            <p><strong>Rating:</strong> ${movie.vote_average}</p>
+          `;
+
+          container.appendChild(movieElement);
+        });
+      })
+      .catch(err => {
+        console.error('Error fetching movies:', err);
+      });
+  </script>
+
+</body>
+</html>
